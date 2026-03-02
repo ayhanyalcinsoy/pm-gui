@@ -1,75 +1,36 @@
-Mevcut Proje Yapısı
-src/
-├── main.rs
-├── lib.rs
-├── gui/
-│   ├── app.rs
-│   ├── mod.rs
-│   ├── events.rs
-│   ├── image_loader.rs
-│   ├── themes.rs
-│   └── components/
-│       ├── mod.rs
-│       ├── sidebar.rs
-│       ├── package_grid.rs
-│       ├── package_details.rs
-│       └── settings_modal.rs
-├── backend/
-│   ├── mod.rs
-│   ├── package_manager.rs
-│   ├── repository.rs
-│   └── xml_parser.rs
-└── config/
-    ├── mod.rs
-    ├── settings.rs
-    └── themes.rs
+# Pisi GNU/Linux Paket Yöneticisi (Tauri)
 
-Şu anki proje durumu:
+Bu uygulama, Pisi GNU/Linux için geliştirilmiş, modern ve hızlı bir paket yöneticisi grafik arayüzüdür. **Tauri v2** framework'ü kullanılarak Rust (backend) ve HTML/JS (frontend) mimarisiyle inşa edilmiştir.
 
-    ✅ Temel paket yönetici arayüzü
+## 🚀 Öne Çıkan Özellikler
+- **Modüler Layout**: HTML tabanlı bileşen sistemi ile kolay özelleştirilebilir arayüz.
+- **Yüksek Performans**: `bincode` tabanlı XML önbellekleme ile anlık veri erişimi.
+- **Gerçek Zamanlı İstatistikler**: Sistemdeki paket durumuna göre anlık güncellenen sayacı ve veriler.
+- **Modern Arayüz**: Dark/Light tema desteği ve hızlı kategori geçişleri.
 
-    ✅ Welcome ekranı ve kategori geçişleri
+## 📁 Proje Yapısı
+- `src/`: Core Pisi mantığı ve XML parser (Rust).
+- `src-tauri/`: Tauri yapılandırması ve Rust API komutları.
+- `frontend/`: 
+    - `components/`: Ayrı HTML bileşenleri (Header, Sidebar, Layout).
+    - `app.js`: Ana uygulama mantığı ve asenkron veri yönetimi.
+    - `style.css`: Modern ve responsive tasarım.
 
-    ✅ Ayarlar paneli
+## 🛠️ Teknik Detaylar ve Geçiş Süreci
+Uygulama daha önce `egui` framework'ü ile geliştirilmekteydi. Tauri'ye geçiş süreci, yeni layout sistemi ve performans iyileştirmeleri hakkında detaylı bilgi için:
 
-    ✅ Light/Dark tema desteği
+👉 **[MIGRATION.md - Teknik Detaylar ve Yenilikler](./MIGRATION.md)**
 
-    ✅ Modüler mimari (backend, config, gui)
+## 🔨 Geliştirme Notları
+Uygulamayı geliştirmek veya test etmek için:
 
-    ✅ Gerçek XML parsing (şu an mock data)
+```bash
+# Bağımlılıkları kontrol et
+cargo check
 
-    ❌ Pisi paket yöneticisi entegrasyonu
+# Geliştirme modunda çalıştır
+cargo tauri dev
+```
 
-    ❌ Sistem teması algılama
-
-    ❌ Paket arama ve filtreleme
-
-İş Bölümü Önerileri
-
-Hangi alanlarda katkıda bulunmak istersiniz?
-
- 1.   Backend Geliştirme
-
-      ❌  XML parser'ı gerçek verilerle çalışacak şekilde güncelleme
-
-      ❌  Pisi komutları entegrasyonu
-
-      ❌  Paket cache ve repo yönetimi
-
-  2.  Frontend/UI Geliştirme
-
-      ❌ Paket arama ve filtreleme
-
-      ❌ Daha gelişmiş paket detay görünümü
-
-      ❌ Sistem teması algılama
-
-      ❌ Responsive tasarım iyileştirmeleri
-
-  3.  Özellik Geliştirme
-
-      ❌  Paket güncelleme yöneticisi
-
-      ❌  Batch işlemler (toplu kurma/kaldırma)
-
-      ❌ Paket istatistikleri ve raporlama
+---
+*Pisi Linux Takımı*

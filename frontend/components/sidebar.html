@@ -1,0 +1,57 @@
+<aside class="sidebar">
+
+
+    <div class="sidebar-section">
+        <h3 data-i18n="components">Bileşenler</h3>
+        <ul id="components-list" class="components-list">
+
+            <!-- Components will be loaded dynamically -->
+        </ul>
+    </div>
+    <div class="sidebar-section">
+        <h3 data-i18n="categories">Kategoriler</h3>
+        <ul class="category-list">
+            <li>
+                <button class="category-btn active" data-category="all">
+                    <span data-i18n="all_packages">Tüm Paketler</span> (<span id="sidebar-total-count">0</span>)
+                </button>
+            </li>
+            <li>
+                <button class="category-btn" data-category="installed">
+                    <span data-i18n="installed_packages">Kurulu Paketler</span> (<span
+                        id="sidebar-installed-count">0</span>)
+                </button>
+            </li>
+            <li>
+                <button class="category-btn" data-category="updates">
+                    <span data-i18n="upgradable_packages">Güncellenecek</span> (<span
+                        id="sidebar-updates-count">0</span>)
+                </button>
+            </li>
+            <li>
+                <button class="category-btn" data-category="explorer">
+                    <span data-i18n="discover">Keşfet</span>
+                </button>
+            </li>
+        </ul>
+    </div>
+
+
+    <div class="sidebar-section">
+        <h3 data-i18n="repo_status">Repo Durumu</h3>
+        <div class="repo-status">
+            <div class="status-item">
+                <span class="status-dot online"></span>
+                Stable Repo
+            </div>
+            <div class="status-item">
+                <span class="status-dot online"></span>
+                Contrib Repo
+            </div>
+            <div class="status-item">
+                <span class="status-text"><span data-i18n="last_sync">Son sync</span>: <span data-i18n="just_now">Az
+                        önce</span></span>
+            </div>
+        </div>
+    </div>
+</aside>
